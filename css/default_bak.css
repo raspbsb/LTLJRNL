@@ -1,0 +1,41 @@
+/* 
+font-family: "Bentham", serif;
+
+font-family: "PT Serif", serif;
+
+font-family: "Libre Baskerville", serif;
+ */
+body{
+  font-family: "PT Serif", serif;
+  font-size: 18px;
+}
+/* HEADER */
+
+header{
+  height: 600px;
+  /* background-image: url(../image/header_bg.jpg);
+  background-repeat: no-repeat;
+  background-position: 50% 0%;
+  background-size: cover; */
+  background: 
+  linear-gradient(
+  rgba(0, 0, 0, .5)), 
+  url('../image/header_bg.jpg') no-repeat center top/cover;
+}
+
+header *{
+  color: white;
+  text-align: center;
+}
+
+h1{
+  font-size: 30px;
+  border: white solid 1px;
+}
+
+/* MAIN */
+
+
+/* FOOTER */
+
+
